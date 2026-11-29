@@ -19,7 +19,8 @@
         <driversConfig config="config/drivers.xml"/>
         <artifactsConfig config="config/artifacts.xml"/>
         <dbms id="DAMENG" instance="plus.wcj.jetbrains.plugins.dameng.DamengDatabaseDbms.DAMENG"/>
-        <extensionFallback dbms="DAMENG" fallbackDbms="ORACLE"/>
+        <!-- 注释掉此行就能恢复显示所有模式，这行会导致下拉选项只能看到用户数据，不管怎么切换方言都没用 -->
+        <!-- <extensionFallback dbms="DAMENG" fallbackDbms="ORACLE"/> -->
         <addToHSet item="DAMENG" set="ORACLE_LIKE"/>
         <addToHSet item="DAMENG" set="PSEUDO_SUPPORTED"/>
     </extensions>
