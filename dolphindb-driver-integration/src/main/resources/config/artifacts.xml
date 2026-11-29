@@ -1,9 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <artifacts>
   <artifact id="DolphinDB Driver" name="DolphinDB Driver">
+    <version version="3.00.6.1">
+      <item type="maven" url="com.dolphindb:jdbc:3.00.6.1"/>
+      <channel id="stable"/>
+    </version>
     <version version="3.00.5.0">
       <item type="maven" url="com.dolphindb:jdbc:3.00.5.0"/>
-      <channel id="stable"/>
     </version>
     <version version="3.00.4.0">
       <item type="maven" url="com.dolphindb:jdbc:3.00.4.0"/>

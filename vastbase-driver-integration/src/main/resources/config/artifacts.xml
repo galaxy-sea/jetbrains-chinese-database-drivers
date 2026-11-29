@@ -1,9 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <artifacts>
   <artifact id="Vastbase G100 Driver" name="Vastbase G100 Driver">
+    <version version="2.16.10">
+      <item type="maven" url="cn.com.vastdata:vastbase-jdbc:2.16.1v"/>
+      <channel id="stable"/>
+    </version>
     <version version="2.13.70">
       <item type="maven" url="cn.com.vastdata:vastbase-jdbc:2.13.7v"/>
-      <channel id="stable"/>
     </version>
     <version version="2.70">
       <item type="maven" url="cn.com.vastdata:vastbase-jdbc:2.7v"/>
@@ -31,6 +34,9 @@
     </version>
     <version version="2.150">
       <item type="maven" url="cn.com.vastdata:vastbase-jdbc:2.15v"/>
+    </version>
+    <version version="2.160">
+      <item type="maven" url="cn.com.vastdata:vastbase-jdbc:2.16v"/>
     </version>
   </artifact>
   <artifact id="Vastbase G100 p Driver" name="Vastbase G100 p Driver">
@@ -67,6 +73,9 @@
     </version>
     <version version="2.150">
       <item type="maven" url="cn.com.vastdata:vastbase-jdbc:2.15p"/>
+    </version>
+    <version version="2.160">
+      <item type="maven" url="cn.com.vastdata:vastbase-jdbc:2.16p"/>
     </version>
   </artifact>
 </artifacts>

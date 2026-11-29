@@ -1,9 +1,18 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <artifacts>
   <artifact id="ByteHouse Driver" name="ByteHouse Driver">
+    <version version="1.1.98">
+      <item type="url" url="https://artifact.bytedance.com/repository/releases/com/bytedance/bytehouse/driver-java/1.1.98/driver-java-1.1.98.jar"/>
+      <channel id="stable"/>
+    </version>
+    <version version="1.1.97">
+      <item type="url" url="https://artifact.bytedance.com/repository/releases/com/bytedance/bytehouse/driver-java/1.1.97/driver-java-1.1.97.jar"/>
+    </version>
+    <version version="1.1.96">
+      <item type="url" url="https://artifact.bytedance.com/repository/releases/com/bytedance/bytehouse/driver-java/1.1.96/driver-java-1.1.96.jar"/>
+    </version>
     <version version="1.1.93">
       <item type="url" url="https://artifact.bytedance.com/repository/releases/com/bytedance/bytehouse/driver-java/1.1.93/driver-java-1.1.93.jar"/>
-      <channel id="stable"/>
     </version>
     <version version="1.1.92">
       <item type="url" url="https://artifact.bytedance.com/repository/releases/com/bytedance/bytehouse/driver-java/1.1.92/driver-java-1.1.92.jar"/>

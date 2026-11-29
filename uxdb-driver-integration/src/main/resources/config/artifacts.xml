@@ -23,5 +23,11 @@
     <version version="2.1.2.40">
       <item type="url" url="http://cd.uxsino.com:10882/repository/thirdparty/com/uxsino/uxdb/uxdbjdbc/2.1.2.4a/uxdbjdbc-2.1.2.4a.jar"/>
     </version>
+    <version version="2.1.2.60">
+      <item type="url" url="http://cd.uxsino.com:10882/repository/thirdparty/com/uxsino/uxdb/uxdbjdbc/2.1.2.6a/uxdbjdbc-2.1.2.6a.jar"/>
+    </version>
+    <version version="2.1.2.60">
+      <item type="url" url="http://cd.uxsino.com:10882/repository/thirdparty/com/uxsino/uxdb/uxdbjdbc/2.1.2.6b/uxdbjdbc-2.1.2.6b.jar"/>
+    </version>
   </artifact>
 </artifacts>
